@@ -1,5 +1,13 @@
 cmake_minimum_required(VERSION 3.5)
+cmake_policy(VERSION 3.28)
+
 project(grid_map_sdf)
+
+unset(FLANN_ROOT CACHE)
+unset(FLANN_ROOT)
+if(DEFINED ENV{FLANN_ROOT})
+  set(ENV{FLANN_ROOT} "")
+endif()
 
 
 ## Find ament_cmake macros and libraries
